@@ -9,7 +9,9 @@ Age int not null
 INSERT INTO student VALUES(1, "AMAN", 26);
 INSERT INTO student VALUES(2, "SHRADHA", 24);
 
-SELECT * FROM student;alter table student
+SELECT * FROM student;
+
+alter table student
 add column city VARCHAR(50);
 
 
