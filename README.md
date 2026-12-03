@@ -3,19 +3,16 @@ MySQL Practice and SQL Projects
 
 ## Topics Covered
 
-1. Database and Table Basics 
-2. Insert and Select Queries
-3. Table Creation (CREATE TABLE)
-4. Insert Data
-5. Select Data
-6. Crude oPERATION
-7. WHERE FILTERING
-8. ORDER BY and LIMIT
-9. GROUP BY
-10. HAVING CLAUSE
-11. SQL JOINS
-    - INNER JOINS
-    - LEFT JOINS
-    - RIGHT JOINS
-    - LEFT JOIN WITH IS NULL
-      
+1. [Database and Table Basics](01-Database-and-table.sql)
+   - Insert and Select Queries
+   - Table Creation (CREATE TABLE)
+2. [CRUD Operations](02-CRUD_OPERATIONS.sql)
+3. [WHERE Filtering](03-Where-Filtering.sql)
+4. [ORDER BY and LIMIT](04-Order-Limit.sql)
+5. [GROUP BY](05-Group-By.sql)
+6. [HAVING Clause](06-Having%20Clause.sql)
+7. [SQL JOINS](07-Joins.sql)
+   - INNER JOIN
+   - LEFT JOIN
+   - RIGHT JOIN
+   - LEFT JOIN with IS NULL
