@@ -17,3 +17,11 @@ MySQL Practice and SQL Projects
    - RIGHT JOIN
    - LEFT JOIN with IS NULL
 8. [Subqueries](08-subqueries.sql)
+   - In Operators
+   - Not In Operators
+   - Any Operators
+   - All Operators
+   - Corelated Subqueries
+   - Exist
+   - Not Exist
+   
