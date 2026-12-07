@@ -24,4 +24,8 @@ MySQL Practice and SQL Projects
    - Corelated Subqueries
    - Exist
    - Not Exist
-9. [Case Statement](09-Case-Statement.sql)    
+9. [Case Statement](09-Case-Statement.sql)
+   - Case with Else
+   - Multiple When
+   - Case With Order By
+   - Case with Count (Aggregate function)
