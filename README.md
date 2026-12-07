@@ -29,3 +29,4 @@ MySQL Practice and SQL Projects
    - Multiple When
    - Case With Order By
    - Case with Count (Aggregate function)
+10. [Window Function](10-Window-function.sql)
