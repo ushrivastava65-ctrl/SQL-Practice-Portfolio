@@ -1,5 +1,7 @@
 use college;
 
+-- Case with Else
+
 Select name,
 age,
 Case 
