@@ -16,3 +16,4 @@ MySQL Practice and SQL Projects
    - LEFT JOIN
    - RIGHT JOIN
    - LEFT JOIN with IS NULL
+8. [Subqueries](08-subqueries.sql)
