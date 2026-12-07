@@ -24,4 +24,4 @@ MySQL Practice and SQL Projects
    - Corelated Subqueries
    - Exist
    - Not Exist
-9. [Case STatement](09-Case-Sttement.sql)    
+9. [Case Statement](09-Case-Statement.sql)    
